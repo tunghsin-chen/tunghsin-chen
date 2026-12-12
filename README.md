@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Tung-Hsin Chen (David)
 
-<!--
-**tunghsin-chen/tunghsin-chen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a medically qualified (MBBS) software engineer, finishing a BEng in Software Engineering at Queen's University Belfast in 2027. I worked as a doctor in Yangon before moving into software, and I build tools for problems I saw on the wards.
 
-Here are some ideas to get you started:
+**Now building: ClinixFlow.** A clinical results-notification system, so clinicians stop chasing pathology and radiology results by phone or by refreshing records. It's my final-year project, built with React, TypeScript, Python FastAPI (WebSockets) and PostgreSQL. A showcase is coming in early 2027.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Experience:** 12-month software engineering placement at Signifyd in Belfast. I worked on the frontend (React, TypeScript, React Query, Playwright), then on backend Java microservices with Kubernetes and Terraform.
+
+**Tech I use:** Java, Python, TypeScript, SQL · React, FastAPI, Spring Boot, Node.js · PostgreSQL, MongoDB · Docker, Kubernetes, Terraform, CI/CD · scikit-learn
+
+**Interested in:** digital health, clinical software and health data.
+
+Find me on [LinkedIn](https://www.linkedin.com/in/chen-tung-hsin-231919264)
